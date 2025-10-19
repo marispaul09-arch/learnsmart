@@ -1,0 +1,95 @@
+:root {
+  --maxw: 900px;
+  --primary: #004aad;
+  --accent: #008cff;
+  --bg: #f8f9fb;
+  --text: #111;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header.site-header {
+  background: var(--primary);
+  color: #fff;
+  padding: 1rem 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  display: inline-block;
+  font-size: 1.6rem;
+}
+
+nav {
+  float: right;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  margin-top: 2rem;
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+section h2 {
+  color: var(--primary);
+  margin-top: 0;
+}
+
+.resurse-list li {
+  margin: 0.5rem 0;
+}
+
+.resurse-list a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.resurse-list a:hover {
+  text-decoration: underline;
+}
+
+footer.site-footer {
+  background: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 3rem;
+  border-top: 1px solid #ddd;
+}
+
+@media (max-width: 700px) {
+  nav {
+    float: none;
+    display: block;
+    margin-top: 0.5rem;
+  }
+  nav a {
+    display: inline-block;
+    margin: 0.5rem;
+  }
+}
